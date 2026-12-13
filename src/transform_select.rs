@@ -139,7 +139,7 @@ pub struct TransformSelection {
 /// ## `derived_mb_type` treatment
 ///
 /// Table 7-2 references `derived_mb_type == 3` / `== 4` (intra / intra+Q).
-/// [`DerivedMbType::value`] returns exactly those integers for the intra
+/// `DerivedMbType::value` returns exactly those integers for the intra
 /// variants, so the predicate is expressed against
 /// [`DerivedMbType::is_intra`]. A `None` `derived_mb_type` (a block whose
 /// macroblock carries no decoded type, e.g. a not-coded / skipped MB) is

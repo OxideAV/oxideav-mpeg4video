@@ -4,9 +4,9 @@
 //! and the reversible-VLC texture partition (Table B.23, emitted by
 //! [`crate::vlc_encode::put_ac_events_rvlc`]).
 //!
-//! The encoders describe every macroblock as an [`MbFields`] record
+//! The encoders describe every macroblock as an `MbFields` record
 //! (the syntax elements, already VLC-decided) and hand it to a
-//! [`PacketWriter`], which owns the layout:
+//! `PacketWriter`, which owns the layout:
 //!
 //! * **combined syntax** (`data_partitioned == 0`) — the §6.2.6
 //!   `macroblock()` order: `not_coded`, `mcbpc`, `ac_pred_flag`,
@@ -17,9 +17,9 @@
 //!   partition 2 = per MB `ac_pred_flag` + `cbpy`, partition 3 = the AC
 //!   texture;
 //! * **`data_partitioned_p_vop()`** — partition 1 = per MB `not_coded`
-//!   [+ `mcbpc` [+ `mcsel` on an S(GMC)-VOP `derived_mb_type < 2`
-//!   macroblock] + `motion_vector()`s (none when `mcsel == 1`)],
-//!   `motion_marker`, partition 2 = per coded MB [`ac_pred_flag`] +
+//!   \[+ `mcbpc` \[+ `mcsel` on an S(GMC)-VOP `derived_mb_type < 2`
+//!   macroblock\] + `motion_vector()`s (none when `mcsel == 1`)\],
+//!   `motion_marker`, partition 2 = per coded MB `ac_pred_flag` +
 //!   `cbpy` [+ `dquant`] [+ intra DC], partition 3 = the AC texture.
 //!
 //! A packet is cut at the first macroblock boundary after the packet
@@ -28,7 +28,7 @@
 //! and a `video_packet_header`). The cut resets every prediction state
 //! the decoder resets (§E.1.2: intra predictors, motion predictors,
 //! and the running quantiser re-seeded by `quant_scale`) — the caller
-//! performs those resets when [`PacketWriter::maybe_cut`] reports a
+//! performs those resets when `PacketWriter::maybe_cut` reports a
 //! cut. `header_extension_code` alternates packet by packet so both
 //! decoder branches are exercised (HEC on the first packet after the
 //! VOP header carries the duplicated timing / type / fcode fields);

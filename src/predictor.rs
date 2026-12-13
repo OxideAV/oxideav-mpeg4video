@@ -192,7 +192,7 @@ pub fn select_dc_direction(fa: i32, fb: i32, fc: i32) -> DcPredictionDirection {
 /// The `//` operator in the spec (§4.1 arithmetic operators) denotes
 /// integer division with rounding to the *nearest* integer,
 /// half-integer values away from zero (`3//2 == 2`, `-3//2 == -2`) —
-/// see [`div_round_half_away`].
+/// see `div_round_half_away`.
 ///
 /// # Panics
 ///

@@ -25,7 +25,7 @@
 //!
 //! The emitted unit is decoded back through
 //! [`crate::vop_decode::decode_s_gmc_vop_macroblocks`] +
-//! [`assemble_s_gmc_vop_frame`] — the same closed loop as the I/P/B
+//! `assemble_s_gmc_vop_frame` — the same closed loop as the I/P/B
 //! encoders.
 //!
 //! Provenance: §6.2.5 (`sprite_trajectory()`, `warping_mv_code()`),

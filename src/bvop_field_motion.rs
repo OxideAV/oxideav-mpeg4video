@@ -253,7 +253,7 @@ pub fn field_forward_prediction<S: Sample>(
 ///
 /// Reconstructs the top/bottom backward field MVs through `bank`
 /// (updating PMV slots 2,3 — with the §7.7.2.2 bottom-x quirk that reads
-/// PMV[1].x) and compensates from the backward reference.
+/// `PMV[1]`.x) and compensates from the backward reference.
 #[allow(clippy::too_many_arguments)]
 pub fn field_backward_prediction<S: Sample>(
     bank: &mut FieldPmvBank,

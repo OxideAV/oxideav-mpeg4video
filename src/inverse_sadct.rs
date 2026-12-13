@@ -274,7 +274,7 @@ fn inverse_sadct_float(
 ///
 /// * **I-∆S1** extracts `mean_value = F[0][0] / 8` and zeroes `F[0][0]`.
 /// * **I-∆S2** runs the inverse SA-DCT (steps I-S1..I-S5) on the modified
-///   coefficients via [`inverse_sadct_float`].
+///   coefficients via `inverse_sadct_float`.
 /// * **I-∆S3** computes the ∆DC correction term that compensates the
 ///   systematic error from the overwritten (non-zero) SA-DCT DC:
 ///

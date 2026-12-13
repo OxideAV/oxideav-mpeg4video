@@ -86,8 +86,8 @@
 //! * Apply the §7.6.1.3 extended-padding pass for exterior macroblocks.
 //! * Decimate the shape mask for the §7.6.1.4 chrominance path. The
 //!   chroma shape comes from §6.1.3.6 subsampling and is the caller's
-//!   responsibility; this module's [`MacroblockShape::CHROMA_SIDE`] /
-//!   [`MacroblockShape::LUMA_SIDE`] entry points operate on whichever
+//!   responsibility; this module's `MacroblockShape::CHROMA_SIDE` /
+//!   `MacroblockShape::LUMA_SIDE` entry points operate on whichever
 //!   side length the caller supplies via const generics.
 //! * Cover the §7.6.1.5 interlaced-VOP per-field padding. Interlaced
 //!   padding splits the macroblock into two 16×8 fields and applies

@@ -518,7 +518,7 @@ pub const fn field_chroma_dy_qpel(luma_field_mvy_qpel: i32) -> i32 {
 /// Identical to [`field_motion_compensate_one_reference`] except the two
 /// luma field blocks are interpolated with the §7.6.2.2 quarter-pel
 /// cascade on the field reference grid
-/// ([`interpolate_block_qpel_field_into`]) rather than the half-sample
+/// ([`interpolate_block_qpel_field_into`](crate::quarter_sample::interpolate_block_qpel_field_into)) rather than the half-sample
 /// [`mc`] routine. The luma field MVs (`mvs.top` / `mvs.bottom`) are in
 /// quarter-pel frame coordinates with even vertical components
 /// (§7.7.2.1).

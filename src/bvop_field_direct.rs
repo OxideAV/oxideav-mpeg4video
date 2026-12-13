@@ -30,7 +30,7 @@
 //! `MV[i].y` halved from its even frame-coordinate form, the sum
 //! doubled back for the frame-coordinate `mc` call) so the §7.7.2
 //! evenness invariant of field motion vectors is preserved — see
-//! [`derive_field`] for the clause-level derivation.
+//! `derive_field` for the clause-level derivation.
 //!
 //! ## §7.7.2.2 field-period temporal references
 //!

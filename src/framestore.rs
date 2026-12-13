@@ -1,8 +1,8 @@
 //! Decoded-picture buffer (frame store) for the §7.6.1 reference-frame
 //! chain.
 //!
-//! The per-macroblock motion-compensation drivers ([`MvDriver`],
-//! [`BVopMvDriver`]) consume *reference planes* — borrowed
+//! The per-macroblock motion-compensation drivers (`MvDriver`,
+//! `BVopMvDriver`) consume *reference planes* — borrowed
 //! [`ReferenceVop`] views over previously-decoded VOP samples — and emit
 //! one [`ReconstructedMacroblock`] per macroblock. Until now the caller
 //! had to materialise those planes by hand and decide, per VOP, which

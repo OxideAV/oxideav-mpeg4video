@@ -146,8 +146,8 @@ pub fn inverse_quant_intra_dc(
 /// ```
 ///
 /// The "Sign incorporation" sentence in §7.4.4.2.1 says "The sign of
-/// QF[v][u] is then incorporated to obtain F''[v][u]: F''[v][u] =
-/// Sign(QF[v][u]) * |F''[v][u]|." The intermediate magnitude is
+/// `QF[v][u]` is then incorporated to obtain `F''[v][u]`: `F''[v][u]` =
+/// Sign(`QF[v][u]`) * |`F''[v][u]`|." The intermediate magnitude is
 /// computed on `|QF|`.
 ///
 /// # Panics
@@ -216,8 +216,7 @@ pub fn inverse_quant_method2(qf: &[[i32; 8]; 8], ctx: InverseQuantContext) -> [[
 /// §7.4.4.1.2 method-1 reconstruction for one non-DC coefficient.
 ///
 /// Intra: `F''[v][u] = (QF[v][u] * W[0][v][u] * quantiser_scale * 2) / 16`.
-/// Non-intra: `F''[v][u] = ((2*QF[v][u] + Sign(QF[v][u])) * W[1][v][u]
-/// * quantiser_scale) / 16`.
+/// Non-intra: `F''[v][u] = ((2*QF[v][u] + Sign(QF[v][u])) * W[1][v][u] * quantiser_scale) / 16`.
 ///
 /// Both branches short-circuit to 0 when `QF[v][u] == 0` (the
 /// §7.4.4.6 pseudo-code's first `if`); the caller-driven short-circuit

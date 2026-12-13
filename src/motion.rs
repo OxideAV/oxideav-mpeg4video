@@ -60,7 +60,7 @@
 //!   the *delta* via §7.6.3 with `Px = Py = 0`; the scaled-predictor
 //!   combination is a later round.
 //! * The four-MV (`inter4v`) per-block decode loop — the caller invokes
-//!   [`decode_motion_vector`] once per block.
+//!   `decode_motion_vector` once per block.
 //! * Interlaced field motion vectors (`field_prediction`) and the
 //!   half-precision vertical adjustment of §7.6.3's closing paragraph.
 

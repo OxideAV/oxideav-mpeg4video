@@ -5,7 +5,7 @@
 //!
 //! * [`crate::motion::decode_motion_vector_delta`] — the §6.2.6.2
 //!   `motion_vector(mode)` body (Table B.12 `mv_data` VLC + the
-//!   `r_size`-bit residual) reconstructed to a [`MotionVectorDelta`]
+//!   `r_size`-bit residual) reconstructed to a `MotionVectorDelta`
 //!   via the §7.6.3 recurrence.
 //! * [`crate::mv_predictor_grid::MvGrid::predictor_candidates`] — the
 //!   Figure 7-34 candidate gather (`MV1` / `MV2` / `MV3` positions for

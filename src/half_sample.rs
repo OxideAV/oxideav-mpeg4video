@@ -51,7 +51,7 @@
 //!
 //! When a reference-sample fetch lands outside the decoded VOP area,
 //! §7.6.4 dictates that the last full pel inside the area is used
-//! ("edge sample"). [`fetch_clamped`] applies this rule against a
+//! ("edge sample"). `fetch_clamped` applies this rule against a
 //! caller-supplied `ReferenceVop` rectangle: any integer sample
 //! coordinate `(x, y)` is clipped to `[0, width-1] × [0, height-1]`
 //! before the fetch. The clipping is performed *per component*

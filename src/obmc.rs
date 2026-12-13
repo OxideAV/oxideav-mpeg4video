@@ -25,7 +25,7 @@
 //! the right for pixels in the right half (`i >= 4`).
 //!
 //! The §7.6.6 prose lists four remote-MV substitution rules; see
-//! [`RemoteBlockKind`] and [`ObmcNeighbourhood::resolved_remote_mv`].
+//! [`RemoteBlockKind`] and `ObmcNeighbourhood::resolved_remote_mv`.
 //!
 //! H0/H1/H2 are the §7.6.6 weighting matrices transcribed from
 //! Figures 7-35, 7-36 and 7-37 of ISO/IEC 14496-2:2004 (3rd edition).

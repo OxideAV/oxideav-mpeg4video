@@ -9,7 +9,7 @@
 //!
 //! The reader is fallible: any attempt to read past the end of the
 //! supplied slice returns [`BitReaderError::EndOfStream`]. Callers
-//! map this into the crate's [`crate::Error::Truncated`] variant.
+//! map this into the crate's `crate::Error::Truncated` variant.
 //!
 //! Provenance: behaviour is derived from the bit-stream conventions
 //! described in §6.1.1 and the syntax tables in §6.2 of ISO/IEC
@@ -164,7 +164,7 @@ impl<'a> BitReader<'a> {
 ///
 /// The reverse decode of a Reversible VLC (§E.1.3) reads the last bit of
 /// the DCT-coefficient region first, then the next-to-last, and so on.
-/// The bits *emitted* by [`read_bit_reverse`] are therefore in
+/// The bits *emitted* by `read_bit_reverse` are therefore in
 /// stream order but visited tail-first: the first call returns the bit
 /// at `end_bit - 1`, the second the bit at `end_bit - 2`, etc. A caller
 /// reconstructing a codeword shifts each emitted bit into the LSB of an

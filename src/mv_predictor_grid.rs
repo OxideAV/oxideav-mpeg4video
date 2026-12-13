@@ -71,7 +71,7 @@
 //! ## Validity / substitution
 //!
 //! After resolving the three sub-grid positions a candidate is
-//! [`Some(MotionVector)`] when its luminance sub-block carries a
+//! `Some(MotionVector)` when its luminance sub-block carries a
 //! valid (non-transparent) motion vector inside the current VOP +
 //! video packet + GOB, and [`None`] otherwise. The boundary cases
 //! collapse into [`None`] via:

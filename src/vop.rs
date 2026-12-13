@@ -31,7 +31,7 @@
 //! progressive-rectangular** branch of the VOP syntax. The following
 //! optional fields, although present in the spec syntax table, are
 //! intentionally skipped here because they require state from the VOL
-//! header that the round-1 [`VolHeader`](crate::VolHeader) does **not**
+//! header that the round-1 [`VolHeader`] does **not**
 //! yet expose:
 //!
 //! * `newpred_enable` — needs a VOL flag round 1 did not parse.

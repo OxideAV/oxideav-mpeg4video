@@ -435,9 +435,7 @@ fn half_pel_b_src<S: QpelSource>(
 
 /// §7.6.2.2.1 vertical half-pel `c` at integer `(int_x, int_y)`.
 ///
-/// Half-pel position is between `(int_x, int_y)` and `(int_x, int_y
-/// + 1)`. Equivalent to `(Σ C[j] * (A_{0, -j} + A_{0, +j}) + 128 -
-///   rc) / 256`, then clipped.
+/// Half-pel position is between `(int_x, int_y)` and `(int_x, int_y + 1)`. Equivalent to `(Σ C[j] * (A_{0, -j} + A_{0, +j}) + 128 - rc) / 256`, then clipped.
 #[inline]
 pub fn half_pel_c_any<P: Sample>(
     vop: &ReferenceVop<'_, P>,
@@ -923,7 +921,7 @@ fn cascade_block<S: QpelSource>(
 ///
 /// Per §7.6.2.2 the sub-pel cascade runs on a per-block
 /// `(M+1)×(N+1)` reference block that is symmetrically extended by
-/// three samples at each boundary ([`MirroredRefBlock`]) — motion
+/// three samples at each boundary (`MirroredRefBlock`) — motion
 /// compensation of four 8×8 blocks with one shared vector therefore
 /// does **not** equal one 16×16 interpolation with that vector
 /// (§7.6.9.5.3 NOTE). §7.6.4 edge clamping applies while reading the

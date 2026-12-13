@@ -29,8 +29,7 @@
 //!    VOP: `d[y][x] = p[y][x] + f[y][x]`."
 //! 3. **Final clip.** "Finally, the calculated luminance and chrominance
 //!    values of the reconstructed VOP are saturated so that
-//!    `d[y][x] = 2^bits_per_pixel - 1` when `d[y][x] > 2^bits_per_pixel
-//!    - 1`, `d[y][x]` when `0 <= d[y][x] <= 2^bits_per_pixel - 1`, and
+//!    `d[y][x] = 2^bits_per_pixel - 1` when `d[y][x] > 2^bits_per_pixel - 1`, `d[y][x]` when `0 <= d[y][x] <= 2^bits_per_pixel - 1`, and
 //!    `0` when `d[y][x] < 0`."
 //!
 //! The §7.3 step-3 clip is the same shape as the §7.4.5 saturation

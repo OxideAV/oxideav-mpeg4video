@@ -61,7 +61,7 @@ use crate::vop_decode::{AnchorMbMotion, decode_p_vop_macroblocks};
 /// the `fcode == 1` window, whose refined half-pel vector stays inside
 /// the Table 7-9 range `[-32, 31]` (half-sample units). Wider `fcode`
 /// windows extend this with a coarse-to-fine search
-/// ([`search_window_pels`]).
+/// (`search_window_pels`).
 pub const SEARCH_RANGE: i32 = 8;
 
 /// The Table 7-9 motion-vector range `[low, high]` for `fcode`, in

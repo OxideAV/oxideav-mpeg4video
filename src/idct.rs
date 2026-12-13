@@ -204,7 +204,7 @@ fn idct_1d_reference(input: &[f64; N]) -> [f64; N] {
 /// The computation is a straightforward two-pass separable IDCT (row
 /// pass over `u`, column pass over `v`) in `f64`, then rounded to the
 /// nearest integer. A mathematically exact half-integer (detected
-/// within [`HALF_INTEGER_TOLERANCE`], so the `f64` evaluation error
+/// within `HALF_INTEGER_TOLERANCE`, so the `f64` evaluation error
 /// cannot tip it either way) rounds away from zero, the §4 convention
 /// for half-integers; [`idct_8x8_rounded`] selects the alternative.
 pub fn idct_8x8(coefficients: &[[i32; 8]; 8], bits_per_pixel: u32) -> [[i32; 8]; 8] {
