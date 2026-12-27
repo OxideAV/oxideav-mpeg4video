@@ -6,6 +6,12 @@ to [SemVer](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.1.13](https://github.com/OxideAV/oxideav-mpeg4video/compare/v0.1.12...v0.1.13) - 2026-12-27
+
+### Other
+
+- Require oxideav-core 0.3
+
 ## [0.1.12](https://github.com/OxideAV/oxideav-mpeg4video/compare/v0.1.11...v0.1.12) - 2026-12-13
 
 ### Other
