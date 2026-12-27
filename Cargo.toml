@@ -25,7 +25,7 @@ default = []
 nightly = []
 
 [dependencies]
-oxideav-core = "0.1"
+oxideav-core = "0.3"
 
 [[bench]]
 name = "throughput"
